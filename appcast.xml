@@ -5,16 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>NEON Launcher</title>
     <sparkle:bundleIdentifier>ie.cathalhenry.NeonLauncher</sparkle:bundleIdentifier>
     <item>
-      <title>NEON 0.9.8</title>
-      <sparkle:version>17</sparkle:version>
-      <sparkle:shortVersionString>0.9.8</sparkle:shortVersionString>
+      <title>NEON 0.9.9</title>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>0.9.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Tue, 15 Dec 2026 15:13:25 GMT</pubDate>
-      <description>Manual update checks now show progress, available versions, errors and up-to-date status inside Settings → Updates. Check for Updates from the N menu opens the same panel. Choose Review &amp; install to continue in Sparkle when an update is available.</description>
-      <enclosure url="https://github.com/cathalhenry/NEON-Releases/releases/download/v0.9.8/Neon-v0.9.8.zip" length="1649730" type="application/octet-stream" sparkle:edSignature="b/MWLNKLliKF06FEEXZBnZEftFDz82KuqVc3wax2wcZ/q6Z2cd/QifCra3ND/RnZu3rpMEwhXTCKLS/CzHJDBg=="></enclosure>
+      <pubDate>Tue, 15 Dec 2026 15:48:50 GMT</pubDate>
+      <description>NEON now covers the menu bar on the active display while the launcher is open. Floating mode still leaves the Dock visible. The cyan and pink N is smaller and more transparent at 20 × 15 points and 80% opacity.</description>
+      <enclosure url="https://github.com/cathalhenry/NEON-Releases/releases/download/v0.9.9/Neon-v0.9.9.zip" length="1653242" type="application/octet-stream" sparkle:edSignature="dKmQA4yGEzBvnUgXRjOViJHiE1kMZQmdJAd77MRYYkJYgRm2nHl3/88jBPvRhh0j700wG/xhhUY8AXZrL7R2Dw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: vkw+ZIgjGNDaFSVzyh3DimQLcXb76l63rr66Cj+R+r/ZhLZOU6VcxawHezW4PhqBdQx/CXjBi3xSaKIRib0oAg==
-length: 1392
+edSignature: jT3rKLBlQyi+kRboA3vDhrjY+p4vj8eWosH1B87zz1xrMV+IT+j8i8kH/ufLL5ZzxoBd3m8ZtSzyaqy0cZpABw==
+length: 1350
 -->
