@@ -5,16 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>NEON Launcher</title>
     <sparkle:bundleIdentifier>ie.cathalhenry.NeonLauncher</sparkle:bundleIdentifier>
     <item>
-      <title>NEON 0.9.7</title>
-      <sparkle:version>16</sparkle:version>
-      <sparkle:shortVersionString>0.9.7</sparkle:shortVersionString>
+      <title>NEON 0.9.8</title>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>0.9.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Tue, 15 Dec 2026 14:50:02 GMT</pubDate>
-      <description>NEON can now check for signed app updates from GitHub. Open Settings → Updates or choose Check for Updates from the menu bar. Checks run daily by default. Automatic installation and beta releases are opt-in. This Apple Silicon build requires macOS 14 or later and is not notarised.</description>
-      <enclosure url="https://github.com/cathalhenry/NEON-Releases/releases/download/v0.9.7/Neon-v0.9.7.zip" length="1630763" type="application/octet-stream" sparkle:edSignature="xyFfML5Y554dO1cdm02r9YWVFA+MVyGLnTOwsTi3tkoqM5MLkocJ7TY6QNGR2e4uhpHIIb8noymkfAAZqdYlAQ=="></enclosure>
+      <pubDate>Tue, 15 Dec 2026 15:13:25 GMT</pubDate>
+      <description>Manual update checks now show progress, available versions, errors and up-to-date status inside Settings → Updates. Check for Updates from the N menu opens the same panel. Choose Review &amp; install to continue in Sparkle when an update is available.</description>
+      <enclosure url="https://github.com/cathalhenry/NEON-Releases/releases/download/v0.9.8/Neon-v0.9.8.zip" length="1649730" type="application/octet-stream" sparkle:edSignature="b/MWLNKLliKF06FEEXZBnZEftFDz82KuqVc3wax2wcZ/q6Z2cd/QifCra3ND/RnZu3rpMEwhXTCKLS/CzHJDBg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FY+FQ2OXuI0TQouvIURGzaO5diVwz4n13sC9LN8bEtXaiOM4Fe8EOdDZ1QwJxEJDkKZwZMIRICxuL4pems8lBw==
-length: 1422
+edSignature: vkw+ZIgjGNDaFSVzyh3DimQLcXb76l63rr66Cj+R+r/ZhLZOU6VcxawHezW4PhqBdQx/CXjBi3xSaKIRib0oAg==
+length: 1392
 -->
