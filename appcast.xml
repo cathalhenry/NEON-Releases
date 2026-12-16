@@ -5,16 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>NEON Launcher</title>
     <sparkle:bundleIdentifier>ie.cathalhenry.NeonLauncher</sparkle:bundleIdentifier>
     <item>
-      <title>NEON 0.9.9</title>
-      <sparkle:version>18</sparkle:version>
-      <sparkle:shortVersionString>0.9.9</sparkle:shortVersionString>
+      <title>NEON 0.10.0</title>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Tue, 15 Dec 2026 15:48:50 GMT</pubDate>
-      <description>NEON now covers the menu bar on the active display while the launcher is open. Floating mode still leaves the Dock visible. The cyan and pink N is smaller and more transparent at 20 × 15 points and 80% opacity.</description>
-      <enclosure url="https://github.com/cathalhenry/NEON-Releases/releases/download/v0.9.9/Neon-v0.9.9.zip" length="1653242" type="application/octet-stream" sparkle:edSignature="dKmQA4yGEzBvnUgXRjOViJHiE1kMZQmdJAd77MRYYkJYgRm2nHl3/88jBPvRhh0j700wG/xhhUY8AXZrL7R2Dw=="></enclosure>
+      <pubDate>Wed, 16 Dec 2026 08:33:34 GMT</pubDate>
+      <description>Cyberdeck adds a full-width search bar, Homebrew inventory and selected upgrades, Quick Controls and a single row of eight pinned apps. Review and confirm Homebrew changes before they run. Per-display brightness uses BetterDisplay. Bluetooth opens System Settings unless blueutil is available. To return to the original four panels, turn off Cyberdeck in Settings → Display. No terminal is included.</description>
+      <enclosure url="https://github.com/cathalhenry/NEON-Releases/releases/download/v0.10.0/Neon-v0.10.0.zip" length="1884861" type="application/octet-stream" sparkle:edSignature="39N6PlSvAcbPjKEi7omQRu6756x+lpR+coB720uVCZMu1Ma09daTwhdGvaE5Y9H0nyZ51UFLIrtrv+zv6utcBA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: jT3rKLBlQyi+kRboA3vDhrjY+p4vj8eWosH1B87zz1xrMV+IT+j8i8kH/ufLL5ZzxoBd3m8ZtSzyaqy0cZpABw==
-length: 1350
+edSignature: qpQFGSeAekinSjSf3M+Gj5fmmq2i1jBoe/JiwN/L6TNMsnA+m6bVVPUQUvWelBl03MaZK5UnYbIM3TleVbnWCw==
+length: 1544
 -->
