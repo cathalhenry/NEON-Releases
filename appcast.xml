@@ -5,16 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>NEON Launcher</title>
     <sparkle:bundleIdentifier>ie.cathalhenry.NeonLauncher</sparkle:bundleIdentifier>
     <item>
-      <title>NEON 0.10.2</title>
-      <sparkle:version>21</sparkle:version>
-      <sparkle:shortVersionString>0.10.2</sparkle:shortVersionString>
+      <title>NEON 0.10.3</title>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>0.10.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Mon, 21 Dec 2026 13:24:18 GMT</pubDate>
-      <description>&lt;ul&gt;&lt;li&gt;Bluetooth now includes its own helper. No separate Homebrew installation is needed.&lt;/li&gt;&lt;li&gt;Select Focus → SETUP for a checklist with exact shortcut names, setup instructions and a check for missing names.&lt;/li&gt;&lt;li&gt;Settings → Updates warns when installing an update may require administrator approval.&lt;/li&gt;&lt;li&gt;Added a pixel N app icon and formatted release notes as individual bullets.&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/cathalhenry/NEON-Releases/releases/download/v0.10.2/Neon-v0.10.2.zip" length="2120414" type="application/octet-stream" sparkle:edSignature="UMhYNi3AFOSnHqnDE5dARvUJz1PDSzkq46EmS7OKcuqjRDaUEft8ktrxl9LhvjcwtbjrIEeyob2D1iTBeiSGBw=="></enclosure>
+      <pubDate>Mon, 21 Dec 2026 15:35:50 GMT</pubDate>
+      <description>&lt;ul&gt;&lt;li&gt;Open Settings → Permissions to review Bluetooth, screen capture and login item access. Select ⓘ for details or Recheck to refresh.&lt;/li&gt;&lt;li&gt;New users can skip setup and start searching immediately. Existing users keep their normal startup flow.&lt;/li&gt;&lt;li&gt;Quick Controls waits for Bluetooth permission before reading power. Choose ACCESS to review the request without switching Bluetooth on or off.&lt;/li&gt;&lt;li&gt;Check Homebrew, blueutil, BetterDisplay, Sparkle and Focus shortcut names in one place. New users can opt into automatic Focus status checks.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/cathalhenry/NEON-Releases/releases/download/v0.10.3/Neon-v0.10.3.zip" length="2166539" type="application/octet-stream" sparkle:edSignature="1SEbIXEJ5p9cujtvwPhahV0+CV+DF1XgVofDdE3oTBMs7GkpHdLBOEYtorjbwSuyER+96/KayhioCBhajPcPBw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: /7lmWm7P8Rxh+7qOtARKorR5RKcHi074w9ZWP3sWh2o7c6OSQn7D+4aW1agNuwQxY9iY2rq0a578bghxIzt6Ag==
-length: 1609
+edSignature: TF79HUYiJKMAQfb+K/w/VTrzdLANESS6pfzSO7Je2dHrAH8KxGCG+i1DbH1IGJTuyUjUcFc+1EFOTK7pFmFrBw==
+length: 1769
 -->
