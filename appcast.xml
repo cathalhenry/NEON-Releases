@@ -5,20 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>NEON Launcher</title>
     <sparkle:bundleIdentifier>ie.cathalhenry.NeonLauncher</sparkle:bundleIdentifier>
     <item>
-      <title>NEON 0.10.1</title>
-      <sparkle:version>20</sparkle:version>
-      <sparkle:shortVersionString>0.10.1</sparkle:shortVersionString>
+      <title>NEON 0.10.2</title>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>0.10.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Mon, 21 Dec 2026 13:10:00 GMT</pubDate>
-      <description>- Settings → Updates now offers Install &amp; restart for the version shown. NEON displays installation stages inline. System permission prompts may still appear.
-- Added Developer ID signing for the application, Sparkle helpers and installer, resumable Apple notarisation with progress, and Gatekeeper checks for both downloads.
-
-- Bluetooth now switches on or off with one click when blueutil is available. The tile displays the reported power state and opens Bluetooth settings when direct switching is unavailable.
-- Focus cycles through your chosen macOS Focus modes and then switches off. The tile displays the current mode. Configure the order under Settings → Display and create the matching macOS Shortcuts as described in the README.</description>
-      <enclosure url="https://github.com/cathalhenry/NEON-Releases/releases/download/v0.10.1/Neon-v0.10.1.zip" length="2029871" type="application/octet-stream" sparkle:edSignature="iNRD5sIH9cmvKnGHYs/JR/lJeLu4YAWzXYSlh9JtyNJq/ISkr2hTwYgvVtq/TPGLqXu8AaDTbkhWMDVXTK2jAQ=="></enclosure>
+      <pubDate>Mon, 21 Dec 2026 13:24:18 GMT</pubDate>
+      <description>&lt;ul&gt;&lt;li&gt;Bluetooth now includes its own helper. No separate Homebrew installation is needed.&lt;/li&gt;&lt;li&gt;Select Focus → SETUP for a checklist with exact shortcut names, setup instructions and a check for missing names.&lt;/li&gt;&lt;li&gt;Settings → Updates warns when installing an update may require administrator approval.&lt;/li&gt;&lt;li&gt;Added a pixel N app icon and formatted release notes as individual bullets.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/cathalhenry/NEON-Releases/releases/download/v0.10.2/Neon-v0.10.2.zip" length="2120414" type="application/octet-stream" sparkle:edSignature="UMhYNi3AFOSnHqnDE5dARvUJz1PDSzkq46EmS7OKcuqjRDaUEft8ktrxl9LhvjcwtbjrIEeyob2D1iTBeiSGBw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: YCKpULpUS001qQ78Nzyig/gQqFmKfMW99Gz2Vyff0IKa+t97aePOQ1KI/LGZ81ayNClp0uOQ3QcHCHXXtpoSAw==
-length: 1890
+edSignature: /7lmWm7P8Rxh+7qOtARKorR5RKcHi074w9ZWP3sWh2o7c6OSQn7D+4aW1agNuwQxY9iY2rq0a578bghxIzt6Ag==
+length: 1609
 -->
