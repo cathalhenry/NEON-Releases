@@ -5,16 +5,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>NEON Launcher</title>
     <sparkle:bundleIdentifier>ie.cathalhenry.NeonLauncher</sparkle:bundleIdentifier>
     <item>
-      <title>NEON 0.10.0</title>
-      <sparkle:version>19</sparkle:version>
-      <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
+      <title>NEON 0.10.1</title>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>0.10.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Wed, 16 Dec 2026 08:33:34 GMT</pubDate>
-      <description>Cyberdeck adds a full-width search bar, Homebrew inventory and selected upgrades, Quick Controls and a single row of eight pinned apps. Review and confirm Homebrew changes before they run. Per-display brightness uses BetterDisplay. Bluetooth opens System Settings unless blueutil is available. To return to the original four panels, turn off Cyberdeck in Settings → Display. No terminal is included.</description>
-      <enclosure url="https://github.com/cathalhenry/NEON-Releases/releases/download/v0.10.0/Neon-v0.10.0.zip" length="1884861" type="application/octet-stream" sparkle:edSignature="39N6PlSvAcbPjKEi7omQRu6756x+lpR+coB720uVCZMu1Ma09daTwhdGvaE5Y9H0nyZ51UFLIrtrv+zv6utcBA=="></enclosure>
+      <pubDate>Mon, 21 Dec 2026 13:10:00 GMT</pubDate>
+      <description>- Settings → Updates now offers Install &amp; restart for the version shown. NEON displays installation stages inline. System permission prompts may still appear.
+- Added Developer ID signing for the application, Sparkle helpers and installer, resumable Apple notarisation with progress, and Gatekeeper checks for both downloads.
+
+- Bluetooth now switches on or off with one click when blueutil is available. The tile displays the reported power state and opens Bluetooth settings when direct switching is unavailable.
+- Focus cycles through your chosen macOS Focus modes and then switches off. The tile displays the current mode. Configure the order under Settings → Display and create the matching macOS Shortcuts as described in the README.</description>
+      <enclosure url="https://github.com/cathalhenry/NEON-Releases/releases/download/v0.10.1/Neon-v0.10.1.zip" length="2029871" type="application/octet-stream" sparkle:edSignature="iNRD5sIH9cmvKnGHYs/JR/lJeLu4YAWzXYSlh9JtyNJq/ISkr2hTwYgvVtq/TPGLqXu8AaDTbkhWMDVXTK2jAQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: qpQFGSeAekinSjSf3M+Gj5fmmq2i1jBoe/JiwN/L6TNMsnA+m6bVVPUQUvWelBl03MaZK5UnYbIM3TleVbnWCw==
-length: 1544
+edSignature: YCKpULpUS001qQ78Nzyig/gQqFmKfMW99Gz2Vyff0IKa+t97aePOQ1KI/LGZ81ayNClp0uOQ3QcHCHXXtpoSAw==
+length: 1890
 -->
