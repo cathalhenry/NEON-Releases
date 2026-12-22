@@ -5,6 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>NEON Launcher</title>
     <sparkle:bundleIdentifier>ie.cathalhenry.NeonLauncher</sparkle:bundleIdentifier>
     <item>
+      <title>NEON 0.10.4 Beta</title>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>0.10.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Tue, 22 Dec 2026 09:28:23 GMT</pubDate>
+      <description>&lt;ul&gt;&lt;li&gt;Settings → Focus adds an experimental Control Centre option. Grant NEON Accessibility access and scan your existing modes before switching.&lt;/li&gt;&lt;li&gt;Reorder modes, exclude individual entries, click to cycle through Off or right-click to choose a mode.&lt;/li&gt;&lt;li&gt;Settings → Permissions shows Accessibility status. Shortcuts remains available with its previous settings.&lt;/li&gt;&lt;li&gt;Control Centre may briefly appear. Changes can sync to other devices when Share Across Devices is enabled.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/cathalhenry/NEON-Releases/releases/download/v0.10.4/Neon-v0.10.4.zip" length="2244097" type="application/octet-stream" sparkle:edSignature="8CJJcaFx9YsTXVuG/HGAJCUqcnh3vJIxYm++7oIj49bWXtg9dttKIGuo5v6YXb7+TDPRcP3bZ2ImfCe0NZnYDg=="></enclosure>
+      <sparkle:channel>beta</sparkle:channel>
+    </item>
+    <item>
       <title>NEON 0.10.3</title>
       <sparkle:version>22</sparkle:version>
       <sparkle:shortVersionString>0.10.3</sparkle:shortVersionString>
@@ -15,6 +25,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: TF79HUYiJKMAQfb+K/w/VTrzdLANESS6pfzSO7Je2dHrAH8KxGCG+i1DbH1IGJTuyUjUcFc+1EFOTK7pFmFrBw==
-length: 1769
+edSignature: Y6LPQGudXXedhi+lnuCuxqFLhBm2YER54IPqr7zS8Pcf77IXksNaYUR+UmWitD/73e66HWZEK/UjlvKzXh6xBw==
+length: 2997
 -->
